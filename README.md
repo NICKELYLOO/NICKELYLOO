@@ -3,7 +3,6 @@
 I follow people that I think that are cool, doesn't mean i want to befriend but I'm always open for new friendships !!
 
 <p align="center">
-BUT TO BE CLEAR DNI BASIC CRITERIA, F*URONE SHIPPERS AND T*NNICKEL SHIPPERS, extended dni is in my strawpage
-
+also im gonna let it clear that I hate fourone and its shippers, so like dni + tennickel shippers can interact as long they dont mention the ship.
 <p align="center">
 "ah, all alone. What else is new." - Nickel BFDIA 16
